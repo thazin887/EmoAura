@@ -33,12 +33,31 @@ continueBtn.addEventListener("click", function () {
     }
 });
 
+
+const records=JSON.parse(localStorage.getItem("emotionRecords")) ||[];
 saveBtn.addEventListener("click",function(){
 
     const emotion = emotionSelect.value;
-    const reson = reasonInput.value;
+    const reason = reasonInput.value.trim();
 
-    console.log (emotion);
-    console.log(reson);
+    if ( reason === ""){
+        alert("Please Enter a reason!");
+        return;
 
-})
+    }
+    const now = new Date();
+    const date = now.toLocaleDateString("ja-JP");
+    const time = now.toLocaleTimeString("ja-JP"); 
+
+    const record ={emotion:emotion,
+                    reason:reason,
+                    date:date,
+                    time:time,
+        };
+
+    records.push(record);
+    localStorage.setItem("emotionRecords",JSON.stringify(records));
+    console.log(records);
+
+
+});
