@@ -22,15 +22,11 @@
             </div>
 
             <div class="welcome">
-                <span class="eyebrow">
-                    YOUR PERSONAL SANCTUARY
-                </span>
+                
 
-                <h1>
-                    How are you<br>
-                    <span class="text-color">
-                        feeling today?
-                    </span>
+                <h1 class = "text-color">
+                    How are you feeling today?
+                    
                 </h1>
 
                 <p class="subtitle">
@@ -38,17 +34,23 @@
                 </p>
             </div>
 
+           
+           
+           
+           
+           
             <div class="form-group">
                 <label for="emotion">
                     YOUR CURRENT MOOD
+               
                 </label>
 <div class="select-wrapper">
-    <select id="emotion" name="emotion">
+     
+    <select id="emotion"  class="emotion-select">
 
-        <option value="">✨ Select your emotion</option>
-
+       <option value="">✨ Select your emotion</option>
         <optgroup label="Positive Emotions">
-            <option value="happy">😊 Happy</option>
+            <option value="happy" >😊 Happy</option>
             <option value="excited">🤩 Excited</option>
             <option value="loved">😍 Loved</option>
             <option value="grateful">🙏 Grateful</option>
@@ -102,7 +104,10 @@
                 WHY DO YOU FEEL THIS WAY?
                 </label>
 
-                <textarea id="reason"placeholder="Write about your feelings..."rows="4"></textarea>
+                <textarea id="reason" placeholder="Write about your feelings..." rows="4"></textarea>
+                <button id="saveBtn" class="contnue-btn" type="button">
+                    Save 
+                </button>
 
             </div>
 
@@ -112,7 +117,6 @@
                 <span>✧</span>
             </div>
 
-        </section>
     </main>
 </body>
 </html>
