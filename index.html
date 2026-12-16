@@ -1,122 +1,318 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <title>EmoAura | Your Emotional Space</title>
 
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css" />
     <script src="script.js" defer></script>
-</head>
+  </head>
 
-<body>
+  <body>
     <main class="mood-container">
-        <section class="mood-card">
+      <section class="mood-card">
+        <div class="brand">
+          <span class="brand-icon">✦</span>
+          EmoAura
+        </div>
+        <nav id="nav" aria-label="Navigation">
+          <button data-screen="inputScreen" data-t="Home">Home</button
+          ><button data-screen="historySection" data-t="History">History</button
+          ><button data-screen="insights" data-t="Insights">Insights</button
+          ><button data-screen="care" data-t="Care">Care</button
+          ><button data-screen="support" data-t="Support">Support</button
+          ><button data-screen="settings" data-t="Settings">Settings</button>
+        </nav>
+        <div id="notice" role="status" aria-live="polite"></div>
+        <section id="locked" hidden>
+          <h2 data-t="Unlock">Unlock</h2>
+          <label for="unlockPassword" data-t="Password">Password</label
+          ><input
+            id="unlockPassword"
+            type="password"
+            autocomplete="current-password"
+          /><button id="unlockBtn" data-t="Unlock">Unlock</button>
+        </section>
+        <div id="inputScreen">
+          <div class="welcome">
+            <h1 class="text-color">How are you feeling today?</h1>
 
-            <div class="brand">
-                <span class="brand-icon">✦</span>
-                EmoAura
+            <p class="subtitle">Take a moment to check in with yourself.</p>
+          </div>
+
+          <div class="form-group">
+            <label for="emotion"> YOUR CURRENT MOOD </label>
+            <div class="select-wrapper">
+              <select id="emotion" class="emotion-select">
+                <option value="">✨ Select your emotion</option>
+                <optgroup label="Positive Emotions">
+                  <option value="happy">😊 Happy</option>
+                  <option value="excited">🤩 Excited</option>
+                  <option value="loved">😍 Loved</option>
+                  <option value="grateful">🙏 Grateful</option>
+                  <option value="relieved">😌 Relieved</option>
+                  <option value="confident">💪 Confident</option>
+                  <option value="hopeful">🌟 Hopeful</option>
+                </optgroup>
+
+                <optgroup label="Difficult Emotions">
+                  <option value="sad">😢 Sad</option>
+                  <option value="angry">😠 Angry</option>
+                  <option value="anxious">😰 Anxious</option>
+                  <option value="lonely">🥺 Lonely</option>
+                  <option value="disappointed">😞 Disappointed</option>
+                  <option value="frustrated">😣 Frustrated</option>
+                  <option value="guilty">😔 Guilty</option>
+                  <option value="embarrassed">😳 Embarrassed</option>
+                  <option value="scared">😨 Scared</option>
+                  <option value="overwhelmed">😵 Overwhelmed</option>
+                </optgroup>
+
+                <optgroup label="Other Emotions">
+                  <option value="calm">😌 Calm</option>
+                  <option value="tired">😴 Tired</option>
+                  <option value="confused">😕 Confused</option>
+                  <option value="bored">😐 Bored</option>
+                </optgroup>
+              </select>
             </div>
+          </div>
 
-            <div class="welcome">
-                
+          <button
+            id="continueBtn"
+            data-t="Continue"
+            class="continue-btn"
+            type="button"
+            disabled
+          >
+            Continue
+            <span>→</span>
+          </button>
 
-                <h1 class = "text-color">
-                    How are you feeling today?
-                    
-                </h1>
+          <p id="message" class="message" role="status" aria-live="polite"></p>
 
-                <p class="subtitle">
-                    Take a moment to check in with yourself.
-                </p>
-            </div>
+          <div id="reasonForm" hidden>
+            <label for="reason"> WHY DO YOU FEEL THIS WAY? </label>
+            <textarea
+              id="reason"
+              data-placeholder="Write about your feelings..."
+              placeholder="Write about your feelings..."
+              rows="4"
+            ></textarea>
 
-           
-           
-           
-           
-           
-            <div class="form-group">
-                <label for="emotion">
-                    YOUR CURRENT MOOD
-               
-                </label>
-<div class="select-wrapper">
-     
-    <select id="emotion"  class="emotion-select">
-
-       <option value="">✨ Select your emotion</option>
-        <optgroup label="Positive Emotions">
-            <option value="happy" >😊 Happy</option>
-            <option value="excited">🤩 Excited</option>
-            <option value="loved">😍 Loved</option>
-            <option value="grateful">🙏 Grateful</option>
-            <option value="relieved">😌 Relieved</option>
-            <option value="confident">💪 Confident</option>
-            <option value="hopeful">🌟 Hopeful</option>
-        </optgroup>
-
-        <optgroup label="Difficult Emotions">
-            <option value="sad">😢 Sad</option>
-            <option value="angry">😠 Angry</option>
-            <option value="anxious">😰 Anxious</option>
-            <option value="lonely">🥺 Lonely</option>
-            <option value="disappointed">😞 Disappointed</option>
-            <option value="frustrated">😣 Frustrated</option>
-            <option value="guilty">😔 Guilty</option>
-            <option value="embarrassed">😳 Embarrassed</option>
-            <option value="scared">😨 Scared</option>
-            <option value="overwhelmed">😵 Overwhelmed</option>
-        </optgroup>
-
-        <optgroup label="Other Emotions">
-            <option value="calm">😌 Calm</option>
-            <option value="tired">😴 Tired</option>
-            <option value="confused">😕 Confused</option>
-            <option value="bored">😐 Bored</option>
-        </optgroup>
-
-    </select>
-</div>
-
-            </div>
-
-            <button id="continueBtn"
-                    class="continue-btn"
-                    type="button"
-                    disabled>
-                Continue
-                <span>→</span>
+            <button id="saveBtn" class="continue-btn" type="button">
+              Save
             </button>
+          </div>
+          <!-- reasonForm end -->
 
-            <p id="message"
-               class="message"
-               role="status"
-               aria-live="polite"></p>
+          <button id="viewHistoryBtn" class="continue-btn" type="button">
+            View Emotion History
+          </button>
+        </div>
+        <!-- inputScreen end -->
 
+        <div id="recordDisplay" hidden>
+          <h2>Your Emotion Record</h2>
+          <p>
+            <span id="savedDate"></span>
+            <span id="savedTime"></span>
+          </p>
 
-            <div id="reasonForm" hidden>
+          <p>
+            <strong>Your feeling:</strong>
+            <span id="savedEmotion"></span>
+          </p>
+          <p><strong>Reason:</strong></p>
+          <p id="savedReason"></p>
 
-                <label for="reason">
-                WHY DO YOU FEEL THIS WAY?
-                </label>
+          <button id="recordHistoryBtn" class="continue-btn" type="button">
+            View Emotion History
+          </button>
 
-                <textarea id="reason" placeholder="Write about your feelings..." rows="4"></textarea>
-                <button id="saveBtn" class="contnue-btn" type="button">
-                    Save 
-                </button>
+          <button id="backBtn" class="continue-btn" type="button">
+            ← Back to Home
+          </button>
+        </div>
+        <!-- recordDisplay end -->
 
-            </div>
+        <section id="historySection" hidden>
+          <h2 class="history-title">Emotion History</h2>
 
-            <div class="card-footer">
-                <span>✧</span>
-                Your feelings matter. Every single one.
-                <span>✧</span>
-            </div>
+          <p class="history-subtitle">
+            A little journey through your feelings.
+          </p>
 
+          <label for="dateFilter" data-t="Filter by date">Filter by date</label
+          ><input id="dateFilter" type="date" /><button
+            id="clearFilter"
+            data-t="Clear filter"
+          >
+            Clear filter
+          </button>
+          <div id="historyList"></div>
+          <button id="historyBackBtn" class="continue-btn" type="button">
+            ← Back to Home
+          </button>
+        </section>
+
+        <section id="insights" hidden>
+          <h2 data-t="Insights">Insights</h2>
+          <p data-t="Last 7 days">Last 7 days</p>
+          <div id="weekly"></div>
+          <h3 data-t="Emotion changes">Emotion changes</h3>
+          <div id="trend"></div>
+          <p data-t="Not a diagnosis">Not a diagnosis</p>
+        </section>
+        <section id="care" hidden>
+          <h2 data-t="Care">Care</h2>
+          <section id="aiCare" class="ai-care">
+            <h3 data-t="AI Self-care">AI Self-care</h3>
+            <p data-t="YOUR CURRENT MOOD">YOUR CURRENT MOOD</p>
+            <div id="aiMood" class="care-mood" aria-live="polite"></div>
+            <label for="aiReason" data-t="Reason:">Reason:</label
+            ><textarea id="aiReason" maxlength="2000" rows="4"></textarea>
+            <button type="button" id="aiGenerate" data-t="Chat" disabled>
+              Chat
+            </button>
+            <p id="aiStatus" role="status" hidden></p>
+            <div id="aiResult" aria-live="polite"></div>
+            <dialog id="aiConsentDialog" aria-labelledby="consentTitle">
+              <h3 id="consentTitle" data-t="Before chatting">
+                Before chatting
+              </h3>
+              <p
+                data-t="I agree to send this emotion and reason to Google Gemini."
+              >
+                I agree to send this emotion and reason to Google Gemini.
+              </p>
+              <p
+                data-t="AI is not therapy. Google free-tier services may use submitted data to improve products. Use fictional or non-sensitive reasons only."
+              >
+                AI is not therapy. Google free-tier services may use submitted
+                data to improve products. Use fictional or non-sensitive reasons
+                only.
+              </p>
+              <button type="button" id="aiAgree" data-t="Agree &amp; Continue">
+                Agree &amp; Continue</button
+              ><button type="button" id="aiCancel" data-t="Cancel" autofocus>
+                Cancel
+              </button>
+            </dialog>
+          </section>
+        </section>
+        <section id="support" hidden>
+          <h2 data-t="Support">Support</h2>
+          <p data-t="Emergency in Japan: call 119 for immediate medical help.">
+            Emergency in Japan: call 119 for immediate medical help.
+          </p>
+          <p
+            data-t="Check service hours, languages and fees on the official website."
+          >
+            Check service hours, languages and fees on the official website.
+          </p>
+          <h3 data-t="Professional counseling">Professional counseling</h3>
+          <article class="ai-response">
+            <a
+              href="https://telljp.com/mental-health-support-in-japan/"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-t="TELL counseling information"
+              >TELL counseling information</a
+            >
+            <p data-t="Online and in-person counseling information.">
+              Online and in-person counseling information.
+            </p>
+          </article>
+          <h3 data-t="General support">General support</h3>
+          <article class="ai-response">
+            <a
+              href="https://www.mhlw.go.jp/mamorouyokokoro/"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-t="MHLW mental health support"
+              >MHLW mental health support</a
+            >
+            <p data-t="Official directory of phone and chat support.">
+              Official directory of phone and chat support.
+            </p>
+          </article>
+          <article class="ai-response">
+            <a
+              href="https://www.mhlw.go.jp/mamorouyokokoro/soudan/sns/"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-t="Online chat support"
+              >Online chat support</a
+            >
+            <p data-t="Directory of online support organizations.">
+              Directory of online support organizations.
+            </p>
+          </article>
+          <article class="ai-response">
+            <a
+              href="https://www.mhlw.go.jp/mamorouyokokoro/soudan/tel/index.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-t="Multilingual phone support"
+              >Multilingual phone support</a
+            >
+            <p data-t="Includes Yorisoi Hotline foreign-language guidance.">
+              Includes Yorisoi Hotline foreign-language guidance.
+            </p>
+          </article>
+          <h3 data-t="Self-care chat">Self-care chat</h3>
+          <p data-t="Chat disclaimer">Chat disclaimer</p>
+          <div id="chatLog" role="log" aria-live="polite"></div>
+          <label for="chatChoice" data-t="Choose a topic">Choose a topic</label
+          ><select id="chatChoice">
+            <option value="stress" data-t="Stress">Stress</option>
+            <option value="sad" data-t="Sadness">Sadness</option>
+            <option value="rest" data-t="Rest">Rest</option></select
+          ><button id="chatSend" data-t="Send">Send</button>
+        </section>
+        <section id="settings" hidden>
+          <h2 data-t="Settings">Settings</h2>
+          <label for="language" data-t="Language">Language</label
+          ><select id="language">
+            <option value="en">English</option>
+            <option value="ja">日本語</option>
+            <option value="my">မြန်မာ</option>
+          </select>
+          <h3 data-t="Reminder">Reminder</h3>
+          <label for="reminderTime" data-t="Daily time">Daily time</label
+          ><input type="time" id="reminderTime" /><button
+            id="reminderSave"
+            data-t="Set reminder"
+          >
+            Set reminder</button
+          ><button id="reminderOff" data-t="Disable reminder">
+            Disable reminder
+          </button>
+          <p data-t="Reminder disclaimer">Reminder disclaimer</p>
+          <h3 data-t="Privacy">Privacy</h3>
+          <p data-t="Privacy disclaimer">Privacy disclaimer</p>
+          <label for="vaultPassword" data-t="Password">Password</label
+          ><input
+            id="vaultPassword"
+            type="password"
+            minlength="8"
+            autocomplete="new-password"
+          /><button id="enableVault" data-t="Encrypt records">
+            Encrypt records</button
+          ><button id="lockBtn" data-t="Lock now">Lock now</button
+          ><button id="exportBtn" data-t="Export backup">Export backup</button>
+        </section>
+        <div class="card-footer">
+          <span>✧</span>
+          <span data-t="Your feelings matter. Every single one."
+            >Your feelings matter. Every single one.</span
+          >
+          <span>✧</span>
+        </div>
+      </section>
     </main>
-</body>
+  </body>
 </html>

@@ -1,0 +1,10 @@
+# Protect API keys
+.env
+.env.*
+!.env.example
+
+# Node.js dependencies
+node_modules/
+
+# Log files
+*.log
