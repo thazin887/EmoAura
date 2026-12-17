@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="6BFi8431s6cDLZ08j0Ng" name="ページ-1">
-        <mxGraphModel dx="2251" dy="499" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+        <mxGraphModel dx="2330" dy="583" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -23,10 +23,10 @@
                     <mxGeometry height="50" width="100" x="790" y="135" as="geometry"/>
                 </mxCell>
                 <mxCell id="sjlsyMyv7hCY5KlJi9rU-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#b0e3e6;strokeColor=#0e8088;" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;✅&lt;/span&gt;記録を日付けと共に保存する" vertex="1">
-                    <mxGeometry height="50" width="100" x="130" y="278" as="geometry"/>
+                    <mxGeometry height="50" width="100" x="230" y="278" as="geometry"/>
                 </mxCell>
-                <mxCell id="sjlsyMyv7hCY5KlJi9rU-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;✅&lt;/span&gt;アプリ画面で感情の種類を選ぶ" vertex="1">
-                    <mxGeometry height="50" width="100" x="10" y="365" as="geometry"/>
+                <mxCell id="sjlsyMyv7hCY5KlJi9rU-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#b0e3e6;strokeColor=#0e8088;" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;✅&lt;/span&gt;アプリ画面で感情の種類を選ぶ" vertex="1">
+                    <mxGeometry height="50" width="100" y="278" as="geometry"/>
                 </mxCell>
                 <mxCell id="sjlsyMyv7hCY5KlJi9rU-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="記録する" vertex="1">
                     <mxGeometry height="50" width="100" x="25" y="135" as="geometry"/>
@@ -43,35 +43,29 @@
                 <mxCell id="sjlsyMyv7hCY5KlJi9rU-20" parent="1" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="ウオーキングスケルトン" vertex="1">
                     <mxGeometry height="50" width="110" x="-110" y="280" as="geometry"/>
                 </mxCell>
-                <mxCell id="sjlsyMyv7hCY5KlJi9rU-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#b0e3e6;strokeColor=#0e8088;" value="✅感情を記録する" vertex="1">
-                    <mxGeometry height="50" width="100" x="20" y="278" as="geometry"/>
-                </mxCell>
                 <mxCell id="C8iHhm4t8tOsX7CuKy1H-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="気持ちをを整える" vertex="1">
                     <mxGeometry height="50" width="110" x="364" y="135" as="geometry"/>
                 </mxCell>
-                <mxCell id="C8iHhm4t8tOsX7CuKy1H-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;✅&lt;/span&gt;起こった理由を記入する" vertex="1">
-                    <mxGeometry height="50" width="100" x="120" y="365" as="geometry"/>
+                <mxCell id="C8iHhm4t8tOsX7CuKy1H-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#b0e3e6;strokeColor=#0e8088;" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;✅&lt;/span&gt;起こった理由を記入する" vertex="1">
+                    <mxGeometry height="50" width="100" x="115" y="278" as="geometry"/>
                 </mxCell>
                 <mxCell id="C8iHhm4t8tOsX7CuKy1H-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="✅感情に応じたアドバイスを見る" vertex="1">
-                    <mxGeometry height="50" width="100" x="474" y="360" as="geometry"/>
+                    <mxGeometry height="50" width="100" x="369" y="360" as="geometry"/>
                 </mxCell>
                 <mxCell id="C8iHhm4t8tOsX7CuKy1H-8" parent="1" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="タスクリスト" vertex="1">
                     <mxGeometry height="50" width="110" x="-110" y="360" as="geometry"/>
                 </mxCell>
                 <mxCell id="C8iHhm4t8tOsX7CuKy1H-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#b0e3e6;strokeColor=#0e8088;" value="✅セルフケアコンテンツを表示する" vertex="1">
-                    <mxGeometry height="50" width="100" x="364" y="280" as="geometry"/>
-                </mxCell>
-                <mxCell id="TvFY61hYBLX94zUtitjq-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;✅&lt;/span&gt;感情記録を保存する" vertex="1">
-                    <mxGeometry height="50" width="100" x="230" y="364" as="geometry"/>
+                    <mxGeometry height="50" width="100" x="369" y="278" as="geometry"/>
                 </mxCell>
                 <mxCell id="TvFY61hYBLX94zUtitjq-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="✅日付けごとに記録を確認できるようにする" vertex="1">
-                    <mxGeometry height="50" width="100" x="785" y="360" as="geometry"/>
+                    <mxGeometry height="50" width="100" x="640" y="360" as="geometry"/>
                 </mxCell>
                 <mxCell id="TvFY61hYBLX94zUtitjq-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="時間を設定し、翌日に感情の状態を聞く通知が来る" vertex="1">
                     <mxGeometry height="50" width="100" x="10" y="450" as="geometry"/>
                 </mxCell>
                 <mxCell id="TvFY61hYBLX94zUtitjq-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="パスワードを入力して記録を見る" vertex="1">
-                    <mxGeometry height="50" width="100" x="1060" y="360" as="geometry"/>
+                    <mxGeometry height="50" width="100" x="1060" y="370" as="geometry"/>
                 </mxCell>
                 <mxCell id="TvFY61hYBLX94zUtitjq-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="日記の履歴を管理する" vertex="1">
                     <mxGeometry height="50" width="90" x="1065" y="135" as="geometry"/>
@@ -79,10 +73,10 @@
                 <mxCell id="TvFY61hYBLX94zUtitjq-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="日記を自分だけ見られるにする" vertex="1">
                     <mxGeometry height="50" width="90" x="1065" y="195" as="geometry"/>
                 </mxCell>
-                <mxCell id="TvFY61hYBLX94zUtitjq-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#b0e3e6;strokeColor=#0e8088;" value="不要な記録を取り消しする" vertex="1">
+                <mxCell id="TvFY61hYBLX94zUtitjq-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#b0e3e6;strokeColor=#0e8088;" value="✅不要な記録を取り消しする" vertex="1">
                     <mxGeometry height="50" width="100" x="1175" y="280" as="geometry"/>
                 </mxCell>
-                <mxCell id="nOVPR99vPOszGFMgDHsq-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#b0e3e6;strokeColor=#0e8088;" value="✅カウンセラーリストを表示する" vertex="1">
+                <mxCell id="nOVPR99vPOszGFMgDHsq-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#b0e3e6;strokeColor=#0e8088;" value="✅サポートリストを表示する" vertex="1">
                     <mxGeometry height="50" width="100" x="620" y="278" as="geometry"/>
                 </mxCell>
                 <mxCell id="nOVPR99vPOszGFMgDHsq-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="感情を共有する" vertex="1">
@@ -94,14 +88,11 @@
                 <mxCell id="nOVPR99vPOszGFMgDHsq-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="感情の変化をグラフで確認する" vertex="1">
                     <mxGeometry height="50" width="100" x="890" y="530" as="geometry"/>
                 </mxCell>
-                <mxCell id="nOVPR99vPOszGFMgDHsq-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#b0e3e6;strokeColor=#0e8088;" value="パスワードが一致したとき記録を表示する" vertex="1">
-                    <mxGeometry height="50" width="100" x="1060" y="278" as="geometry"/>
-                </mxCell>
                 <mxCell id="nOVPR99vPOszGFMgDHsq-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="好きなセルフケアコンテンツを見る" vertex="1">
                     <mxGeometry height="50" width="100" x="364" y="200" as="geometry"/>
                 </mxCell>
-                <mxCell id="nOVPR99vPOszGFMgDHsq-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="週間の感情レポートを見る" vertex="1">
-                    <mxGeometry height="50" width="100" x="780" y="530" as="geometry"/>
+                <mxCell id="nOVPR99vPOszGFMgDHsq-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#b0e3e6;strokeColor=#0e8088;" value="週間の感情レポートを見る" vertex="1">
+                    <mxGeometry height="50" width="100" x="910" y="278" as="geometry"/>
                 </mxCell>
                 <mxCell id="nOVPR99vPOszGFMgDHsq-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="日付で履歴を検索する" vertex="1">
                     <mxGeometry height="50" width="70" x="1065" y="530" as="geometry"/>
@@ -112,23 +103,20 @@
                 <mxCell id="nOVPR99vPOszGFMgDHsq-23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="言語を切り替える" vertex="1">
                     <mxGeometry height="50" width="100" x="125" y="530" as="geometry"/>
                 </mxCell>
-                <mxCell id="nOVPR99vPOszGFMgDHsq-24" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="言語設定する" vertex="1">
-                    <mxGeometry height="50" width="100" x="10" y="530" as="geometry"/>
+                <mxCell id="nOVPR99vPOszGFMgDHsq-24" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="✅言語設定する" vertex="1">
+                    <mxGeometry height="50" width="100" x="15" y="360" as="geometry"/>
                 </mxCell>
                 <mxCell id="SZD1Gx2xsUNWGp_OjGYe-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="日記を取消す" vertex="1">
                     <mxGeometry height="50" width="90" x="1165" y="195" as="geometry"/>
                 </mxCell>
-                <mxCell id="SZD1Gx2xsUNWGp_OjGYe-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="カウンセラーのプロファ－ルを見る" vertex="1">
-                    <mxGeometry height="50" width="100" x="620" y="360" as="geometry"/>
-                </mxCell>
                 <mxCell id="SZD1Gx2xsUNWGp_OjGYe-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#b0e3e6;strokeColor=#0e8088;" value="✅保存した記録を一覧で確認する" vertex="1">
                     <mxGeometry height="50" width="100" x="785" y="278" as="geometry"/>
                 </mxCell>
-                <mxCell id="SZD1Gx2xsUNWGp_OjGYe-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="✅コンテンツを選択できるようにする" vertex="1">
-                    <mxGeometry height="50" width="100" x="360" y="360" as="geometry"/>
+                <mxCell id="SZD1Gx2xsUNWGp_OjGYe-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="コンテンツを選択できるようにする" vertex="1">
+                    <mxGeometry height="50" width="100" x="250" y="450" as="geometry"/>
                 </mxCell>
                 <mxCell id="SZD1Gx2xsUNWGp_OjGYe-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="感情に合うコンテンツをおすすめする" vertex="1">
-                    <mxGeometry height="50" width="100" x="369" y="535" as="geometry"/>
+                    <mxGeometry height="50" width="100" x="314" y="535" as="geometry"/>
                 </mxCell>
                 <mxCell id="SZD1Gx2xsUNWGp_OjGYe-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;" value="通知から感情記録画面を開く" vertex="1">
                     <mxGeometry height="50" width="100" x="125" y="450" as="geometry"/>
